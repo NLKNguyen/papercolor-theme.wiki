@@ -9,3 +9,11 @@ Related projects based on [PaperColor Theme](http://github.com/NLKNguyen/paperco
 
 ### Iterm2
 * [material-iterm](https://github.com/stoeffel/material-iterm)
+
+### Alacritty terminal
+
+* [@thuanpham2311 dotfiles](https://github.com/thuanpham2311/dotfiles/blob/master/alacritty/alacritty-light.yml)
+
+### Kitty terminal
+
+* [@thuanpham2311 dotfiles](https://github.com/thuanpham2311/dotfiles/blob/master/kitty/kitty.conf)
